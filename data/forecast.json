@@ -2,6 +2,36 @@
  "items": [
   {
    "product": "HBM",
+   "low": 25.2,
+   "high": 25.2,
+   "basis": "QoQ",
+   "period": "2026년 3분기",
+   "date": "2026-12-02",
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html"
+  },
+  {
+   "product": "NAND",
+   "low": 24.1,
+   "high": 24.1,
+   "basis": "QoQ",
+   "period": "2026년 3분기",
+   "date": "2026-12-02",
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html"
+  },
+  {
+   "product": "범용 DRAM",
+   "low": 24.5,
+   "high": 24.5,
+   "basis": "QoQ",
+   "period": "2026년 3분기",
+   "date": "2026-12-02",
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html"
+  },
+  {
+   "product": "HBM",
    "low": 24.5,
    "high": 24.5,
    "basis": "QoQ",

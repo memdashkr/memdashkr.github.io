@@ -1,6 +1,35 @@
 {
  "items": [
   {
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+   "outlet": "TrendForce",
+   "lang": "en",
+   "date": "2026-12-02",
+   "tag": "전망",
+   "ko": null,
+   "score": 11
+  },
+  {
+   "title": "[Insights] Memory Spot Price Update: 512Gb TLC Wafer Fall 8.18% on Weak NAND Demand Outlook for the Coming Quarter",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ00tUFFxTV9WQnhFWXI3LVk2R3V5aVh0bmpOWDQ0alJkd0lFX1FfZHRKY1FtOG5fcWJ2aW5QOVJ1RFY2SUxaRW8wQjNmUDF0WDhmSFBzQTRxUFJlQ2ZOdjluOGdpakprWi1OWWZsZVpJdWZxNktaaUtvcGMxUFBhME15c1l5Szc1RnRRdHMyZGZ1YWtzTEQzWE5rcklOdnVjaGpfOXppRFBPNHozRGRZUS03RkVuVnVxc01mTVpNczlRN3EwdHFHeVhGWlU2dVlac3dobUJMVjZPYVVHTmRxSjVmN2YwbXlpcVd4RlJBWWpBYzhIZXVSRVlB?oc=5",
+   "outlet": "TrendForce",
+   "lang": "en",
+   "date": "2026-12-02",
+   "tag": "",
+   "ko": null,
+   "score": 11
+  },
+  {
+   "title": "메모리 현물가격 하락세 지속…낸드 일주일 새 8%↓",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uZm5BZjkyWVc5czdEY2ptR3Y0YVNIejlYUHpjak1zZWRIeFkwYmdDU2NlcUk0YWRPamVCQzU5MHZqQnZPT3N1YTRTeFVBOVp4al9xVlBWbHdTZXg1?oc=5",
+   "outlet": "뉴스핌",
+   "lang": "ko",
+   "date": "2026-12-02",
+   "tag": "",
+   "score": 5
+  },
+  {
    "title": "메모리 가격 상승세 주춤…낸드 하락 전환, D램도 상승폭 둔화",
    "link": "https://www.thelec.kr/news/articleView.html?idxno=66099",
    "outlet": "디일렉",
@@ -66,14 +95,44 @@
    "score": 7
   },
   {
-   "title": "NAND价格23 个月来首次下跌存储芯片周期见顶之争加剧",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IYUhZWkQ3RnhSSGhLOWVkUWtTRGVyQWVrYnNsYUdHSmRQVjc5VTRzZGRfLUhHUHRkQzBmTTEwMjFPcWQtVGt1bXZuZmNmaG9QRS1Bam1UWQ?oc=5",
-   "outlet": "cnBeta.COM",
+   "title": "部分NAND现货跌超30%，AI涨价潮还能支撑多久？",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyNHZRZ1hjeFM1TnRJSE9EUU02RjA4X0pGeGVvUWNJdWE0cW1LcFE5UTE1MmxNZ1JBbERpQmY5blVGUVU0WDhfWjZqX3N2ZmlObUUzYUJKTW5UOHJZ?oc=5",
+   "outlet": "电子工程专辑EE Times China",
    "lang": "zh",
    "date": "2026-12-01",
    "tag": "",
    "ko": null,
-   "score": 5
+   "score": 7
+  },
+  {
+   "title": "2026年存储芯片涨价周期出现分化：HBM与服务器DRAM供应偏紧，NAND现货价格率先回落",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUZKMmpzdHF2clF5NWxJY1JCR2k3RTJESVFWc2JrVFZ2eXJSVFJFSzRvejhjTHF2QlN1TnF2OTRrbExOUmRFSUlWdS1SRjhLVlRCaw?oc=5",
+   "outlet": "虎嗅网",
+   "lang": "zh",
+   "date": "2026-12-01",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "AI 热潮下存储价格首次下跌，超级周期见顶之争升温|东方财富|财联社|NAND|DRAM|存储超级周期_新浪新闻",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mNEttMDhNSkpOWmJpNGxZemFtV3M1TlR4aUxuR0hrMFE4NU5yZnJGeHZHdzk4blB5OHR5ZmpDZ28zV0pRc2tjT2tNVFB5c0VKZzF2TDBzU3lGRlJLaHNfTDhtTQ?oc=5",
+   "outlet": "新浪网",
+   "lang": "zh",
+   "date": "2026-12-01",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "NAND闪存芯片的合约价格23个月来首次下跌",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rR3ctOVVtbjNJaXhPaVNrZmNlb2daMEpDR2NLSEN1MTVERTdXMHFvMmM1cjRydjBISnktTFNhWWlGcHVxeU11cDJhMkU2RU9uVVB1bnQyLU9UaHkxTEg4dXN2VQ?oc=5",
+   "outlet": "新浪网",
+   "lang": "zh",
+   "date": "2026-12-01",
+   "tag": "",
+   "ko": null,
+   "score": 6
   },
   {
    "title": "11월 D램 가격 1.8% 상승…낸드는 23개월 만에 하락 전환",
@@ -165,16 +224,6 @@
    "score": 4
   },
   {
-   "title": "长鑫存储官宣LPDDR5X量产 国产存储加速冲刺博鱼体育开户平台级别竞逐",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lMjFoNnpidW9zblN4OUV4TGpEVXBvaUdOV2NESFA0am96Rm1PUkVVVmNDek84Mjk1cG9Sdm9mdmZqRHZZZmQwaWdVYUh5WlV6bEs4?oc=5",
-   "outlet": "集微网",
-   "lang": "zh",
-   "date": "2026-11-29",
-   "tag": "",
-   "ko": null,
-   "score": 3
-  },
-  {
    "title": "북미가 더 사도 中이 더 줄였다… 낸드 가격, 내년 초 최대 5% 하락 전망",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hamo5dnd4a2lCaDZqa3FPSnNKMkcyejRZXzhHaHBfYlpqMEdqU1FtTGpkWGlFUjdSZDA4RUxwaHFGbi1xOER0akpnWW1rdWJ2TjY3QVRXV2J2ZWxfN2p4bjZnVFNlNkg1NUNLcUVaMNIBb0FVX3lxTE9hamo5dnd4a2lCaDZqa3FPSnNKMkcyejRZXzhHaHBfYlpqMEdqU1FtTGpkWGlFUjdSZDA4RUxwaHFGbi1xOER0akpnWW1rdWJ2TjY3QVRXV2J2ZWxfN2p4bjZnVFNlNkg1NUNLcUVaMA?oc=5",
    "outlet": "더퍼블릭",
@@ -250,36 +299,6 @@
    "date": "2026-11-27",
    "tag": "전망",
    "score": 7
-  },
-  {
-   "title": "HBM4 Price Forecast: Up to $5.50 a Gigabit in 2027",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDhfR0ltTVF6TElmT2o4QV9GaHp2OTVBREcxZlh1d3pGYzlkUmZxdk1BLXZNa0I2TXBCQ25FZnJaTy1zd19oLW5kT2h4TjB1bmxRZzEzUzVsSHFYSHM1a08tc3AyWUxkMG9KUFk2dXJEYVcwdDJCNThXNjZiY1RNSEdncWFXQ1Yyczh0UE9IMl8?oc=5",
-   "outlet": "shattered.io",
-   "lang": "en",
-   "date": "2026-11-27",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "DDR4 spot prices fall as forecast for 2027 DRAM increases is lowered",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTJhMWt1OEI0RVktLVBiM2dWT1h6d1Z0LWNvYWZyd05FTVg3RFI2cG16Zmo0X284QUotZGUxcVE0LVMwMnlhZ0hMSi1Tckxscng1UGw5STJSU3R2U1pjUHhSM1pjZGphdU1IemdlZk9vQVNmXzc2RkJ2eFVkNTFxOQ?oc=5",
-   "outlet": "Mezha.net",
-   "lang": "en",
-   "date": "2026-11-27",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "存储价格明年会否遇转折点？分析师最新研判",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEVZbGEzQTctVmxPTUxZYUhPaERrbG03clgtcFpIdVlZVWp4dUhoS1puVDhsUldEQnh4bE1yNWxGQXd6bVdUS2hzbzh4MmlHNDhTaDM1Ym1YYkRFS2J0cGtWZUg5MEdIa3JqSVRmR3ItRkJCNXNoTWEwSEQzR1ZOampuOE9LcmE1TE02eFYyTQ?oc=5",
-   "outlet": "21财经",
-   "lang": "zh",
-   "date": "2026-11-27",
-   "tag": "",
-   "ko": null,
-   "score": 4
   },
   {
    "title": "NAND闪存要变天！国内市场年底结算承压：消费级SSD价格出现分化",
@@ -415,25 +434,6 @@
    "date": "2026-11-25",
    "tag": "",
    "score": 7
-  },
-  {
-   "title": "낸드플래시 2027년 가격 하락 전망…중국 YMTC 증설에 삼성·SK하이닉스 경쟁 심화",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55UjVBRlZqaTVjZHVVVno1WnlxZVpDTlJGc01DcFpoWnI2VzhobGZoOWVYRFhrd0lGX3BNdVFPbUptblBIQmJnNUYtYUEwTE4zSHRXU0hnbTlNMERQekl3NmV3VVFUbkNNMU92bG9R0gFyQVVfeXFMTWRlM01lZTRxTU5XRkp6eWhpbm4xQ0JRSVJLSTZURWE4Ulh6VkRhTzN6V25sbzI3dEF2TW9JeDBaaFJZVDRTSWZjRlY0a1BHbFplaVZ2aXdXbUtZeWV6ZmFBcjc4UmZDa3RRUkYtN19ZcEpn?oc=5",
-   "outlet": "테크데일리",
-   "lang": "ko",
-   "date": "2026-11-24",
-   "tag": "전망",
-   "score": 8
-  },
-  {
-   "title": "SSD价格迎来转机！存储巨头大幅扩产：先进NAND闪存产能冲击5倍",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lRlRNaVVQSXRfZXlFTXFOR3l1Q0J2N1hDNUg3Y1RFbkdpRTNCYVBvQnRTMEZFZjVhUEpZRm96ZlluTkpXNXNtVnI1TnllSEZRMkNyZ0NaZHY?oc=5",
-   "outlet": "驱动之家",
-   "lang": "zh",
-   "date": "2026-11-24",
-   "tag": "",
-   "ko": null,
-   "score": 6
   }
  ]
 }
