@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESdIBYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESQ?oc=5",
+   "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-05",
+   "tag": "",
+   "score": 3
+  },
+  {
    "title": "DRAM prices rise for eighth month, squeezing PC, phone makers",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NdnhxNnhuZGlRRHEtTDdINU10UEZ0X1htRXlfUk5lbG41Q2VxMWE3bFBrZ2NXTWJUVlFtM2dNdFotcmU3YW96Vkx2a2g5alp2elVSWi00dw?oc=5",
    "outlet": "매일경제",
@@ -36,6 +45,16 @@
    "lang": "ko",
    "date": "2026-12-04",
    "tag": "",
+   "score": 5
+  },
+  {
+   "title": "Sandisk’s CEO Calls Entering NAND “Relatively Impossible.” That’s His Answer to Cracking Spot Prices",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2hsYjJwbWlpZEd1THNLc0otblVwaGRIc1FFWG9ydlgyMXJzSHl2ZVNQcUdaRTVkeW5GR0pQWnc1cEp6LWtvbndWQmhueWhTbjlRaTc1OHVQaFl2cnJUQVJpRlRjNEdaSFlsOTFNQmNZRGFqQ0ota1diZi1pV0JsU09MU2thTTBmeGY0aGhXRkVKcHV6RzVtZ2RacEFDUWsxaG03ZS0xcTBieko1Y1h2QzJtRzZWbkJyQk5vd1VSUQ?oc=5",
+   "outlet": "TIKR.com",
+   "lang": "en",
+   "date": "2026-12-04",
+   "tag": "",
+   "ko": null,
    "score": 5
   },
   {
@@ -415,25 +434,6 @@
    "tag": "",
    "ko": null,
    "score": 5
-  },
-  {
-   "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028, Says TrendForce",
-   "link": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
-   "outlet": "TrendForce",
-   "lang": "en",
-   "date": "2026-11-27",
-   "tag": "",
-   "ko": null,
-   "score": 9
-  },
-  {
-   "title": "[서학개미 레이더] GF증권 D램 전망 하향…2028년 가격 50% 하락 시나리오",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxMF9NVlJ5WVAwd2ZObXlneF9nVXdEcmZ5NGhkOFAtekJaS3g2Q1RLVWxKbmU2cGdUcDM0UVR5TUV3V3VlV0c0RzFn?oc=5",
-   "outlet": "코인리더스",
-   "lang": "ko",
-   "date": "2026-11-27",
-   "tag": "전망",
-   "score": 7
   }
  ]
 }
