@@ -1,9 +1,37 @@
 {
  "items": [
   {
+   "title": "存储涨价潮，开始退烧？",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2T0lWRG1IdnZHRUVKSUJUdVRkdm1jQXZPdzFNNXY0YmlwcHR3TFBtZXA5cm9FblgwcEw5bEM5bFM1VG5VQ19Wa1RTMWFOeW9LUkFQNnZn?oc=5",
+   "outlet": "腾讯新闻",
+   "lang": "zh",
+   "date": "2026-12-05",
+   "tag": "",
+   "ko": null,
+   "score": 4
+  },
+  {
    "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESdIBYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESQ?oc=5",
    "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-05",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FbjFGdklvd1VCeXBkU3piaVMzVGlGcmFSY3pJWnF1MnZ5d3J1b0FxQUtYOW5vbXJYcWZDa3ZiaHJYQ2ZZX1ZnWTFZaEVIcHpnbWRWUmRmejdMazDSAWBBVV95cUxPLWtzTmp3anl4LTlsXzE2SElsYlJ5aHF4RGtLbGxmNER3Qk44Rkt2NHlsTWJZNXEtcHJZWEhUNUY4WU5SSjhHOHJYTGk2T3NoWmhLWEtuc2MyWlVuRXlwZ2I?oc=5",
+   "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-05",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "로이터 \"SK하이닉스, 美뉴욕주 낸드공장 계획 철회\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yNk1VRjV3WUlrVHI5UDFJOS1xVTdWcGNGd2dsWVRSQngxOUNDVWFKN3lDUWJQSWhONWZfQk1aSGg3amU4OXBfTmZQWUxVSU1xeFFURTBNdEdZcWZ0UldpZHRhTDRjX29SUEdydFAwNzBPLUdm?oc=5",
+   "outlet": "연합뉴스 한민족센터",
    "lang": "ko",
    "date": "2026-12-05",
    "tag": "",
@@ -66,6 +94,16 @@
    "tag": "",
    "ko": null,
    "score": 5
+  },
+  {
+   "title": "长江存储冲击全球第二！2027年底前NAND产量要超越SK海力士",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Cb0tCSmNLVjJpU1JLMlRaUmVWakpCUzMxQklnT2hCdmI4MnRkejEyU21CTkhGT2hLQjU0YW9oOFF6NjZ1X3J5SVVJRmpLZEJrUzhHY3NwdmU?oc=5",
+   "outlet": "驱动之家",
+   "lang": "zh",
+   "date": "2026-12-04",
+   "tag": "",
+   "ko": null,
+   "score": 2
   },
   {
    "title": "TrendForce forecasts NAND contract prices to drop 20%-25% by Q4 2027",
@@ -396,44 +434,6 @@
    "tag": "전망",
    "ko": null,
    "score": 7
-  },
-  {
-   "title": "북미가 더 사도 中이 더 줄였다… 낸드 가격, 내년 초 최대 5% 하락 전망",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hamo5dnd4a2lCaDZqa3FPSnNKMkcyejRZXzhHaHBfYlpqMEdqU1FtTGpkWGlFUjdSZDA4RUxwaHFGbi1xOER0akpnWW1rdWJ2TjY3QVRXV2J2ZWxfN2p4bjZnVFNlNkg1NUNLcUVaMNIBb0FVX3lxTE9hamo5dnd4a2lCaDZqa3FPSnNKMkcyejRZXzhHaHBfYlpqMEdqU1FtTGpkWGlFUjdSZDA4RUxwaHFGbi1xOER0akpnWW1rdWJ2TjY3QVRXV2J2ZWxfN2p4bjZnVFNlNkg1NUNLcUVaMA?oc=5",
-   "outlet": "더퍼블릭",
-   "lang": "ko",
-   "date": "2026-11-28",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "“경영 전략인가, 가격 담합인가” 메모리 3사 'D램 담합' 집단소송 장기화, 핵심 산업재 반독점 규제 논의 확산 전망",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudE1ZNmRXZGtCb0xIcllxbXc1VE1FN0U4Ylp0b0JwR3NNdnVfb1FPaVZoWmdrS1M5RTEzSU1WUG8xNldBeXZDT3Z3VDh0eXhLVE9zYkJHRDk1eDA?oc=5",
-   "outlet": "The Economy Korea",
-   "lang": "ko",
-   "date": "2026-11-28",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "研究机构预测存储价格明年或下行 手机厂商下调出货目标",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11UzZSRndOZkdqcWVFWnVEMDQxWFVYcFdYTVJnZ0s2SzM2MGZkaUdMS051dHlZV2EyUjAxYlA1cjFhWnM4dmhBUWZFcEZTOVBabjJGUGYtUGFGc1ptQVJDWlVB?oc=5",
-   "outlet": "证券之星",
-   "lang": "zh",
-   "date": "2026-11-28",
-   "tag": "전망",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "涨价、减配、挤牙膏：手机堆料战，被内存逼停",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSGJYeG1Qc1h3eTZGRHVrNEhBaVJEWDNzbWtjblJCX25jQUNMTTZoMm51V0xISnpBdlJMUHRuOGxIZUtZMFFtWDRYREZPUlh4ZjJHQm9taEt0eWpzWWJTYg?oc=5",
-   "outlet": "ThePaper.cn",
-   "lang": "zh",
-   "date": "2026-11-28",
-   "tag": "",
-   "ko": null,
-   "score": 5
   }
  ]
 }
