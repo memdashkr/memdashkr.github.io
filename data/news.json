@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "title": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wejE3SzVIeFdUenNFNW1NeXlVOVhlb0RqS2dsZ25PTDN3TEpUQXR2X1YzTlZmTnFuS21lcjJ1Nm9WZnA2R1VKeGstLVU1aXB3NUlRMEdKWUJvLTTSAWBBVV95cUxPcWFkU05XUkxlVkxFWm4wTGx1STU3SDFWNV9ONU5ETk4zeXhMYWhMX1N5NkNCbDRsZHFORnJEdF9qQzlKb2VoZDVkek9zSzI0bU1RLUVuWjgyS3ZQY2pXRjQ?oc=5",
+   "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-06",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "[단독] 삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZmZxUXlpMnNYYS1wUE5wV1hQWTZQNDNfM3pjY1RPeW9ZbFFabW1KU3lnQ0xTSkxHcDVYbkVNYkd4N2J1YjdpOTIwTWZjZDI5ZEdIMVBR?oc=5",
+   "outlet": "매일경제",
+   "lang": "ko",
+   "date": "2026-12-06",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "中国长鑫存储为腾讯供应价值200亿元人民币的DRAM",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWM4STlIR01xM1JvdjB0TEJNM0M1UXlBNXNsMEFTWlgwYUpsc3JaNkVEeUNFQlVDSmpna0lqNkYwdnp2V0E3a2xSdnlkdWtUZGluSE5wSG1DYWxlVnhRNGg4ZlJlQUs3eGxxVl95ZnJIQzB1THJNU3RjV00wODhESWd5a0p0TXl0QTVPT2pSNktjelltNjJ0czVpLXotYkEx?oc=5",
+   "outlet": "朝鮮日報中文版",
+   "lang": "zh",
+   "date": "2026-12-06",
+   "tag": "",
+   "ko": null,
+   "score": 2
+  },
+  {
    "title": "存储涨价潮，开始退烧？",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2T0lWRG1IdnZHRUVKSUJUdVRkdm1jQXZPdzFNNXY0YmlwcHR3TFBtZXA5cm9FblgwcEw5bEM5bFM1VG5VQ19Wa1RTMWFOeW9LUkFQNnZn?oc=5",
    "outlet": "腾讯新闻",
@@ -14,24 +42,6 @@
    "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESdIBYEFVX3lxTE9TNmhveFh4allqR0FQMm1yU2xwY29QdFNmNk9GYnVOSFdtajBzUF9GLWk2NWJUN182MlJYdzQ2eHY5STV5N1prNXdsUVRvQ0hVdkFGZmx2Wi05VzdULWdESQ?oc=5",
    "outlet": "연합뉴스",
-   "lang": "ko",
-   "date": "2026-12-05",
-   "tag": "",
-   "score": 3
-  },
-  {
-   "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FbjFGdklvd1VCeXBkU3piaVMzVGlGcmFSY3pJWnF1MnZ5d3J1b0FxQUtYOW5vbXJYcWZDa3ZiaHJYQ2ZZX1ZnWTFZaEVIcHpnbWRWUmRmejdMazDSAWBBVV95cUxPLWtzTmp3anl4LTlsXzE2SElsYlJ5aHF4RGtLbGxmNER3Qk44Rkt2NHlsTWJZNXEtcHJZWEhUNUY4WU5SSjhHOHJYTGk2T3NoWmhLWEtuc2MyWlVuRXlwZ2I?oc=5",
-   "outlet": "연합뉴스",
-   "lang": "ko",
-   "date": "2026-12-05",
-   "tag": "",
-   "score": 3
-  },
-  {
-   "title": "로이터 \"SK하이닉스, 美뉴욕주 낸드공장 계획 철회\"",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yNk1VRjV3WUlrVHI5UDFJOS1xVTdWcGNGd2dsWVRSQngxOUNDVWFKN3lDUWJQSWhONWZfQk1aSGg3amU4OXBfTmZQWUxVSU1xeFFURTBNdEdZcWZ0UldpZHRhTDRjX29SUEdydFAwNzBPLUdm?oc=5",
-   "outlet": "연합뉴스 한민족센터",
    "lang": "ko",
    "date": "2026-12-05",
    "tag": "",
@@ -94,16 +104,6 @@
    "tag": "",
    "ko": null,
    "score": 5
-  },
-  {
-   "title": "长江存储冲击全球第二！2027年底前NAND产量要超越SK海力士",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Cb0tCSmNLVjJpU1JLMlRaUmVWakpCUzMxQklnT2hCdmI4MnRkejEyU21CTkhGT2hLQjU0YW9oOFF6NjZ1X3J5SVVJRmpLZEJrUzhHY3NwdmU?oc=5",
-   "outlet": "驱动之家",
-   "lang": "zh",
-   "date": "2026-12-04",
-   "tag": "",
-   "ko": null,
-   "score": 2
   },
   {
    "title": "TrendForce forecasts NAND contract prices to drop 20%-25% by Q4 2027",
