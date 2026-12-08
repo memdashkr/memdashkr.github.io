@@ -2,6 +2,36 @@
  "items": [
   {
    "product": "HBM",
+   "low": 48.2,
+   "high": 48.2,
+   "basis": "QoQ",
+   "period": "2026년 3분기",
+   "date": "2026-12-07",
+   "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+  },
+  {
+   "product": "NAND",
+   "low": 34.0,
+   "high": 34.0,
+   "basis": "QoQ",
+   "period": "2026년 4분기",
+   "date": "2026-12-07",
+   "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+  },
+  {
+   "product": "NAND",
+   "low": 42.3,
+   "high": 42.3,
+   "basis": "QoQ",
+   "period": "2026년 3분기",
+   "date": "2026-12-07",
+   "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+  },
+  {
+   "product": "HBM",
    "low": 25.2,
    "high": 25.2,
    "basis": "QoQ",
