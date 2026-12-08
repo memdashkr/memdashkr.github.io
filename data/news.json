@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "title": "[News] Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ, with HBM and Server DRAM Leading Gains",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUy1oRFU1UEc4UWhvN2lyaFQ3UURGUEdWRWF5dnlFdExJOE9OMTFGUUFMeUhJZkl5dlBJMlJJbU91UDV5UGVsWDZNT25tNklRbk8tNjFhWlIyanhqNDUwYWotc0ljS2Z0VXdBdWx3UTlGRDBBUHlpMHVzZTBqYWgwNFVPb3dYOHNpWEZjUUFIenlrSk1QSXpVYXVqX1BfODdDY2twQ0lQY1ZDcEVRakNyLVU4LUVGeDZWMTlRSnVvUjYxRUE5dXlDYklUNUZzcFgzbHpQVTM1XzhkVjhOa2c?oc=5",
+   "outlet": "TrendForce",
+   "lang": "en",
+   "date": "2026-12-08",
+   "tag": "전망",
+   "ko": null,
+   "score": 12
+  },
+  {
+   "title": "D램 공급난 여전한데 가격 상승세는 둔화…이유는?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OM0JiVEw2bGZkRHdrdTFNMjdmNjg0QmxFcmM1U21lWE9OWDdDbU44T3JXTWR2Q3RUR3R2T3JMZHBaMC1JTTJlMmljYWU4c09zLU02RlRPbVJ6cTR3bXJqRnlwaXJSRzJs?oc=5",
+   "outlet": "아이티데일리",
+   "lang": "ko",
+   "date": "2026-12-08",
+   "tag": "",
+   "score": 5
+  },
+  {
+   "title": "\"마이크론 수익성 방어에서 삼성전자 SK하이닉스보다 불리\" 평가, D램 가격 상승세 둔화",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iaGhZbmV1OFNjY3hwNlJMTmo5d0VpcUFWWmFKWmt0MjdTZmlERWg0MXc3QUhQTHBPVFlfOEp0ZS1vSlNLYW5ldVFNLThHbmtVVGdnb05kckMxY3hYYXpmSDB1QkoyWWh1eHE1bXJDZ2pzWE0?oc=5",
+   "outlet": "비즈니스포스트",
+   "lang": "ko",
+   "date": "2026-12-08",
+   "tag": "",
+   "score": 5
+  },
+  {
+   "title": "샌디스크(SNDK) 11.35% 폭락…낸드 가격 정점 경고에 AI 반도체주 흔들",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XYWhEZzB1bERpRjFlNVFQLVo0Qm9MdDlyV21TYnBrbFRPMHJ6V01YSDg0QVo1cDRVMUFuUzZseVpmbmRtbEs4MHpXMnRNcXprWUxLZy01ZkRjM2hpbjEyQm9JT3NRZw?oc=5",
+   "outlet": "제민일보",
+   "lang": "ko",
+   "date": "2026-12-08",
+   "tag": "",
+   "score": 5
+  },
+  {
    "title": "[반도체포커스] 낸드 가격 하락 전망 속 HBM 대신 SSD 찾는 중국 AI 기업들",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nSkhsZ2dVWFlmNG9YVW1xRXZBMjhyMFVYbnRqb0JVRDdGa0NSQnJ6Ml9oSTY0N0FqWkJGa00tc0pGM2lsR0pGVExTZ3pWUGM3SGh3dzdEMVR5UndmUmYxWU9Wc2RaVTgwRlNudlVURWFUM3JtWW1B?oc=5",
    "outlet": "이코노미트리뷴",
@@ -97,16 +134,6 @@
    "score": 5
   },
   {
-   "title": "Samsung Pushes for Another 20% DRAM Price Hike in Q4",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWNkUVRpX2JsQ0hKT1FLVUtJeF80U3hyT0ZpR3FfTUltUUhaZ3AxWENwR3RBUF9sdWduLUpBQ2ZMNE56WDR3ZndaUllXeGFLRUdRY1VmY2J2Y0twZG14VnVNVWhEVUxCREFNdHkxR1A0S3hic3BMazJnM013TFRsNzZZUXA3MjRTWFZVYlhNONIBlAFBVV95cUxNeEdsR25uUFFsU3Z6TkVCUVBSWWl2cHJSY2FHNEZPTE1WbjlCOEtyMllnQzYzSXJ5WHVnUDBwRzFKcGl2bnVWY3lCWlVfaGhoOVBadW50czFtdy1lQ19ETUwzbTdDNi1waG1ZMVdsUV8yQUtaTVUtNXNCM2VMUFpocE1DRFR5NUpZcWhST0JyZEtRZEpT?oc=5",
-   "outlet": "TechPowerUp",
-   "lang": "en",
-   "date": "2026-12-07",
-   "tag": "",
-   "ko": null,
-   "score": 5
-  },
-  {
    "title": "上调约15%！三星电子、SK海力士再次提高通用DRAM基板采购价格",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yaGlVTTdBd2NQY3JfanB5S2FaeTJfWGV3eEljbmRWOVJFYU01V1hLRGNXSDRFcVQ2UlE0M1JmNGxWbnV2aHJnb2pFU0thdXJtNlZjaHY2YmE?oc=5",
    "outlet": "驱动之家",
@@ -120,6 +147,16 @@
    "title": "卢伟冰：内存涨价远未结束，手机价格接下来还会继续上涨。 ​",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxUXlzYnFpSl85R0hxZXRFUUlRTDFvWEh1YUh4Ymh0aGhOU0JKVjQ0Q0lCVDRLc19zRFdRT1FqUy16OWc5XzlvY2llVjBneDNwbll0aTFlTHpTcGxSV0lqaklxVQ?oc=5",
    "outlet": "新浪网",
+   "lang": "zh",
+   "date": "2026-12-07",
+   "tag": "",
+   "ko": null,
+   "score": 5
+  },
+  {
+   "title": "三星HBM4价格超700美元…存储企业季度业绩有望引爆“30万亿韩元”",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWxUc1pGZXYwcXdEMVlVa2MxZ0RqQ29tdjRGc29ZYmJYY1JYbDZGNzVMN194TlR1MVRFbnAzamFVR1p4ekw4UFF5VHljYXpfamhLdU8zcnI0NWhkaWJHUDFvanpDcUlLY1hQNWhXYlg0SVJnYlA3dGpocjBfcVlPUUZjVERZM3dpQkFyc0JoSURGUQ?oc=5",
+   "outlet": "朝鮮日報中文版",
    "lang": "zh",
    "date": "2026-12-07",
    "tag": "",
@@ -202,16 +239,6 @@
    "lang": "ko",
    "date": "2026-12-04",
    "tag": "",
-   "score": 5
-  },
-  {
-   "title": "帮主观察｜内存价格涨到翻倍，存储股却先跌！",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTJVUmFNdkJiWHBrd3h3SDV3dVJEZDl2QnFsaXgtSENVcEI2YUtpQk1TQ0Q1UVN2MlZBUnhTWGNpa2t2aUJtZGNXNHdXRWRTMWtkbElDTVVVdDJaekptQmNJaEhYdXNlRHJ6UW91dm1fem9YRXY1Y1ZOWjNIak8zV0EtNDZDSjd1OUVPYnhsQ1lEbUhH?oc=5",
-   "outlet": "新浪网",
-   "lang": "zh",
-   "date": "2026-12-04",
-   "tag": "",
-   "ko": null,
    "score": 5
   },
   {
@@ -302,33 +329,6 @@
    "tag": "",
    "ko": null,
    "score": 6
-  },
-  {
-   "title": "메모리 현물가격 하락세 지속…낸드 일주일 새 8%↓",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uZm5BZjkyWVc5czdEY2ptR3Y0YVNIejlYUHpjak1zZWRIeFkwYmdDU2NlcUk0YWRPamVCQzU5MHZqQnZPT3N1YTRTeFVBOVp4al9xVlBWbHdTZXg1?oc=5",
-   "outlet": "뉴스핌",
-   "lang": "ko",
-   "date": "2026-12-02",
-   "tag": "",
-   "score": 5
-  },
-  {
-   "title": "HBM 가격마저 2배 뛴다…K메모리 초호황 이어간다",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQ2plV1VYU1BnSzBzbDhQVWloSnBOQ3RKME16VlkwTjJZcHJOb2FUMUpwS3J6a0JYYll5Z19xYWc1WnAxTlc0VWZUaXQwWndaUmE5V0dhQnpYN1BPeDgwTlY1WTdBTWZWYThEcNIBckFVX3lxTFBYamY2b1hUcVp3eGJ0dmlhQ1lFTWZJS1RuT3FJaVU0a1o5bTFJTUpCSTREQWxJSkZCT09PSXljTzkzeXZqOHR1X0F6SmlxZThfc2VWSW9kaFJDY1o1eXJNczE4OWNybjNoSVZmbFBaY1JCZw?oc=5",
-   "outlet": "머니투데이",
-   "lang": "ko",
-   "date": "2026-12-02",
-   "tag": "",
-   "score": 5
-  },
-  {
-   "title": "AI가 끌어올린 D램가격, AI 투자 둔화에 하락 전환 경고",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04dUw4NzFFOGhTNzlQUTlTR21UZjA5WU9MenRrNkJoSG1oUE9vREZpejZOUTQ4T0ZVcWxBWE92cHpRQkNUeEh4V3N5S1lUSjZSUXVHTnZxUlRULWN0XzhDcXR0a041VE1W?oc=5",
-   "outlet": "테크월드",
-   "lang": "ko",
-   "date": "2026-12-02",
-   "tag": "",
-   "score": 5
   },
   {
    "title": "메모리 가격 상승세 주춤…낸드 하락 전환, D램도 상승폭 둔화",
