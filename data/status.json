@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-09 07:32 KST",
+ "updated_at": "2026-12-09 16:12 KST",
  "sources": {
   "DRAMeXchange": {
    "ok": true,
-   "msg": "12개 품목 (기준일 2026-12-08)"
+   "msg": "12개 품목 (기준일 2026-12-09)"
   },
   "CFM": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "뉴스": {
    "ok": true,
-   "msg": "신규 111건"
+   "msg": "신규 100건 (일부 실패: 1)"
   },
   "기관 전망": {
-   "ok": true,
-   "msg": "신규 0건"
+   "ok": false,
+   "msg": "403 Client Error: Forbidden for url: https://www.trendforce.com/presscenter/news"
   },
   "신호등": {
    "ok": true,
