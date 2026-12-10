@@ -2,6 +2,26 @@
  "items": [
   {
    "product": "HBM",
+   "low": -19.0,
+   "high": -19.0,
+   "basis": "YoY",
+   "period": "2025년",
+   "date": "2026-12-09",
+   "title": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261209-13347.html"
+  },
+  {
+   "product": "NAND",
+   "low": -19.0,
+   "high": -19.0,
+   "basis": "YoY",
+   "period": "2027년",
+   "date": "2026-12-09",
+   "title": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261209-13347.html"
+  },
+  {
+   "product": "HBM",
    "low": 48.2,
    "high": 48.2,
    "basis": "QoQ",
