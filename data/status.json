@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 17:51 KST",
+ "updated_at": "2026-12-16 01:15 KST",
  "sources": {
   "DRAMeXchange": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "뉴스": {
    "ok": true,
-   "msg": "신규 112건"
+   "msg": "신규 82건 (일부 실패: 1)"
   },
   "기관 전망": {
    "ok": true,

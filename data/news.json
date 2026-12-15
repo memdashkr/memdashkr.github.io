@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66892",
+   "outlet": "디일렉",
+   "lang": "ko",
+   "date": "2026-12-16",
+   "tag": "",
+   "score": 5
+  },
+  {
    "title": "\"너무 올랐나\" 낸드 56% D램 12% 뚝…메모리 현물가 '숨 고르기'",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1Wkt1c3ltM1d1VWVyRDFSTkdhT0FQcy1BYVF5NUlvbHdiOXR2TVVaNUp2Z3JJRFRRVDhzSjc0WE5JWExMcTJkelU0M3RnSVA2RFJoNkhSODdKQVc3RXF6dGdJalM?oc=5",
    "outlet": "뉴스1",
@@ -16,6 +25,26 @@
    "lang": "ko",
    "date": "2026-12-15",
    "tag": "",
+   "score": 6
+  },
+  {
+   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
+   "outlet": "Reuters",
+   "lang": "en",
+   "date": "2026-12-15",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "'Have They Risen Too Much?' NAND Falls 56%, DRAM 12% as Memory Spot Prices 'Take a Breather'",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nWGlSbE1Hc1JQTEpTVHNkSm1SZjNCSnBPRlk3Q0JvaGIwMmNRei1SM0dFSzRZSmF2VkVreDNtdUhDXzlvWFF2ZjRpb3dQVHhNdGxmX3Rn?oc=5",
+   "outlet": "뉴스1",
+   "lang": "en",
+   "date": "2026-12-15",
+   "tag": "",
+   "ko": null,
    "score": 6
   },
   {
@@ -78,6 +107,15 @@
    "title": "국제유가 급락에 11월 수입물가 4.1% 하락…D램 수출가격은 1년 새 166% 급등",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYT01JcVptVldtUURlRkllOERzamVRRnJ4RUNteVZTWUQyVDlIWnR6QVROUnFFS0xjaVpDUkV1enZKajdRR29mblJxYm93bEluRTAybHZYa09lbllQVzN6WjNwaUFNZFVnMVVGdnJIeHJYNkxWaFEwRTBsQTByUQ?oc=5",
    "outlet": "더파워",
+   "lang": "ko",
+   "date": "2026-12-15",
+   "tag": "",
+   "score": 5
+  },
+  {
+   "title": "[특집] 낸드 현물가 급락과 중국의 추격…용인 신규 팹이 맞닥뜨릴 세계 시장",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MNFlPdTVtRkRNWm9uRWwwUVBPNFNQc1lidzFEQXRmZG1aRFlNVDRNMEo2TmxwY3cyVDRYdktYcHJzTzNxRkZWVkJpMURVQV9MaWpNOHlEZ2xFelZqSUZlc0VtWWtTVzBq?oc=5",
+   "outlet": "광교신문",
    "lang": "ko",
    "date": "2026-12-15",
    "tag": "",
@@ -221,15 +259,6 @@
    "score": 6
   },
   {
-   "title": "삼성전자 17만원대로 밀렸는데…낸드 현물가격 2주 새 27% 급락, 커지는 반도체 고점론",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGaHJ2RlRfaWI1ZmlmZFJKdjZUWXZEU2toNzROa2tlRVVOUG5udUpjdzdRbzJFN1lwb0hNU1hKRmZqSW5xbzkxUGlWMzlGS3lIZzdnc0NlRHJsTlJHTUpVdVRXWWNnNWt1V0VCcWpB?oc=5",
-   "outlet": "데일리25",
-   "lang": "ko",
-   "date": "2026-12-14",
-   "tag": "",
-   "score": 5
-  },
-  {
    "title": "存储价格风向变了？闪迪下调2027年NAND需求预期，现在是囤货还是再等等- 行业热点",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TUHdyMkNzbm9xVk83SUpDV3M2d01CSXRfLVBINV9CTS1WelJGTjMtTlRIWUZNbXpoZV9FajRoZmhDdFFHQnJiLTh3cGVqWGJpclExVVZkOGc?oc=5",
    "outlet": "智电网",
@@ -248,15 +277,6 @@
    "tag": "",
    "ko": null,
    "score": 6
-  },
-  {
-   "title": "낸드 현물가 한 주 새 20% 급락…메모리 피크아웃 우려 커지나 |",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qYWpLNi03UVBuRktYOTZ4MWs3cmhxRWtBMmdaZTdKX2tjS2NXbFZFS2VvcjBadkpKeExHY2NlUk1wZk0xbWxZMnktbTlSeFQ3Uy1CNXBTUEJWSWJNOGFrTVNjamNpOEtra242OGNqSEdtaUhy?oc=5",
-   "outlet": "연합인포맥스",
-   "lang": "ko",
-   "date": "2026-12-13",
-   "tag": "",
-   "score": 5
   },
   {
    "title": "2027 SSD price forecast: Why retail cuts may lag",
@@ -404,36 +424,6 @@
    "tag": "",
    "ko": null,
    "score": 6
-  },
-  {
-   "title": "[News] Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ, with HBM and Server DRAM Leading Gains",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUy1oRFU1UEc4UWhvN2lyaFQ3UURGUEdWRWF5dnlFdExJOE9OMTFGUUFMeUhJZkl5dlBJMlJJbU91UDV5UGVsWDZNT25tNklRbk8tNjFhWlIyanhqNDUwYWotc0ljS2Z0VXdBdWx3UTlGRDBBUHlpMHVzZTBqYWgwNFVPb3dYOHNpWEZjUUFIenlrSk1QSXpVYXVqX1BfODdDY2twQ0lQY1ZDcEVRakNyLVU4LUVGeDZWMTlRSnVvUjYxRUE5dXlDYklUNUZzcFgzbHpQVTM1XzhkVjhOa2c?oc=5",
-   "outlet": "TrendForce",
-   "lang": "en",
-   "date": "2026-12-08",
-   "tag": "전망",
-   "ko": null,
-   "score": 12
-  },
-  {
-   "title": "高盛：4Q26存储价格预测高于预期，2027年NAND转谨慎、DRAM大致持平",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmQ0xnS3RRMFMyR1FRaF9Pc1d0Y1pRTU9fclhEa3NPMS1uQ0lTc3cxV2M1V3J3eUVoZjhOSDhRUEttbDMzTENibVlKN3NjN1F3cnRLUGxDSW9iTDZS?oc=5",
-   "outlet": "Moomoo",
-   "lang": "zh",
-   "date": "2026-12-08",
-   "tag": "전망",
-   "ko": null,
-   "score": 8
-  },
-  {
-   "title": "Samsung raises fourth-quarter DRAM contract prices by about 20%",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnQ1RVlNd2NJZnRIVG9EMThHUEVaYjJsdlJIeTBoZlpkcnpIdFFHZDFEcUVSQWxSUk9uZktUYTNFRUx5OWlXZkRSdmpXaVY5SzROTGt2MUh6dzFoLV9xRnBEVFhhbmtnN1QyTG54UEZJRDlueS1NeGd0RVlSaW1jRThzeXBpZw?oc=5",
-   "outlet": "digitimes",
-   "lang": "en",
-   "date": "2026-12-08",
-   "tag": "",
-   "ko": null,
-   "score": 7
   }
  ]
 }
