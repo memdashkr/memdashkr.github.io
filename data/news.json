@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "title": "마이크론, 내년 HBM 가격 2배 인상 전망…AI 메모리 시장 판도 주목",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtUlItdjlsZmJObldCQWN3b2JFN3ZKcXVVUXFhRFNfRF9TcGpicHVESE9Nd1pMTGdIbWlQb3Bka1h0bmpLOGJ1ZzM5UURfTHdGT3VoSDg0bGZ1aklDb3c4UW93T0c4QTQ?oc=5",
+   "outlet": "제민일보",
+   "lang": "ko",
+   "date": "2026-12-17",
+   "tag": "전망",
+   "score": 7
+  },
+  {
+   "title": "D램 현물 가격 하락… 메모리 초호황기 정점 오나",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0QzalRDUGlyQk5NYUc3OTF0LXVtSFhEXzhVNXlCZ0FObkRJM1djUF82VHpVVkdxTlhWTjFheXBHS1ExN3UyRkJTbHJiT0dqbU96Zkh5MEZjMEI4WXFHQVlLR3REY1RRZVNRWkNSQUNNSi1UMXBoVGJjV1R0UXNvLXJobw?oc=5",
+   "outlet": "조선일보",
+   "lang": "ko",
+   "date": "2026-12-17",
+   "tag": "",
+   "score": 5
+  },
+  {
+   "title": "[Insights] Memory Spot Price Update: DDR5 Prices Fall 5.28%; NAND Price Declines Expected to Moderate",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMnFfdFVjR0U4N2hyZW9aNkRCWkpvRkRHQmJtc3NSUHRXT2ZJc1V0d000SUU5dUF1TVVtYkRSZEdWc0EwWllJcFd6V1FwOUh2TDZRQ3lPUm5ZZldhRURNbURiX0lTQTRTN2JLbG53WE0zUTNIb1l1cXAyakY2QlJVYkgyM2dMWDZXQ1g3SElCcURzb2dsWm5LUFZmY0lGYllDWm1VcDNESmVxNkNxd1hrVElXTjRwWUpZeHo5MjZBLWhTYzhkclNHUF9aUmgxa2dfX1RST0Vlcw?oc=5",
+   "outlet": "TrendForce",
+   "lang": "en",
+   "date": "2026-12-16",
+   "tag": "전망",
+   "ko": null,
+   "score": 11
+  },
+  {
    "title": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RV3ZQaFBUZXhPdjJuUjY4YUM0aUVrX2kyMU5rOVhXa3g2dmo2OTNMeHJRYW43d2VkN19jaEI4TUZrZ3VEYVRhazB4bXdXcUx5TXM3RWMzaWpvdw?oc=5",
    "outlet": "한국경제",
@@ -13,6 +41,16 @@
    "title": "AI投资放缓与产能扩张形成双重压力！Omdia预计存储芯片价格2028年开始回落",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GbjRKSkZhbHNhWU12VGQ2UjBjandOSXhtc2w4N09zOExkeWdPNDNHZEFVb2JiT2RKTGlDS2stR2F5X3ZNRkc2OQ?oc=5",
    "outlet": "财联社",
+   "lang": "zh",
+   "date": "2026-12-16",
+   "tag": "전망",
+   "ko": null,
+   "score": 8
+  },
+  {
+   "title": "Omdia与“存储双雄”唱反调：AI内存涨价潮或逆转，预测DRAM价格2028年转跌",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53NUZWWU13MVlpRDdNS3FxZFlZblVvWDdXRnZZZlVxdlZJcUJyOUJMNkVKQWY3MWNYVTJlMlkwLVE2algzMHp1NWh6aEY?oc=5",
+   "outlet": "凤凰网",
    "lang": "zh",
    "date": "2026-12-16",
    "tag": "전망",
@@ -70,6 +108,16 @@
    "title": "Commodity DRAM prices could fall 12% in 2028, Omdia says",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTh2TW5mMktSLTFSOVluU3ZtVUEyNlJSaVFPZ1dWTzlrWjBnaHRadWtKSDFXaGx1WXBhVzBJUlhyMnl6UnIwQXV6ekZBTjhabnZtNmtXa08zWGM4RmZoeXY5UVpwZWVwd25kQ05YYmRYZHBmWDdVWFg3LVlsRFJiX0FR?oc=5",
    "outlet": "digitimes",
+   "lang": "en",
+   "date": "2026-12-16",
+   "tag": "",
+   "ko": null,
+   "score": 7
+  },
+  {
+   "title": "Memory Market Divergence: “IT Is Sluggish, AI Is in Short Supply” ... DRAM Spot Prices Fall for Second Straight Month",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iaUZ4WEZzS0NhVmNWb0Q4dXhsVEVPa1JWVUY2dm9qUmo3blRhUjNvR1FRdGtCaGlfdXFMZ1dsbW9BclY0RnNDNUtSMXdnY25xNkpN?oc=5",
+   "outlet": "매일경제",
    "lang": "en",
    "date": "2026-12-16",
    "tag": "",
@@ -164,6 +212,25 @@
    "score": 6
   },
   {
+   "title": "海外研选 | 存储涨价周期明年或见顶，摩根大通为何仍看好后市？",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uR0JGVEZWdHZ3eTg3RWxncXUyZTNQNWVNSWw5TjZRdWduQmJpZmktYXRpTFg3N0tsNG1hTWJhTE1NbnBBcU1lUA?oc=5",
+   "outlet": "财联社",
+   "lang": "zh",
+   "date": "2026-12-16",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=66892",
+   "outlet": "디일렉",
+   "lang": "ko",
+   "date": "2026-12-16",
+   "tag": "",
+   "score": 5
+  },
+  {
    "title": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDM0NzY3eDFYMlhIeUN1WWZhQW13aklyam12UEV2em5VTXBKeS10ZkZlaVpqU1FDV1ZUbDh0Z1gtMWIwSEdhMHBvVllDYzlMeklpdlZJd3p6a0p6bzhCMkdyeTRVamhzTDd5eUtvRXpLS3ZSTldYS19aU3B1VXNEZUNoaHFncktPdm84NkJId1Uxall2aEVEX3pVR20xVkhCdDl1dDhzV3BUV0xydW9xdjhhZTNkQWpWd01mclRvaGlOQlpELXlHUWl2WDZIMU4zTU1obVhORnpWYUdFTmN2T1Qwci1rTnJHRF9TUzVR?oc=5",
    "outlet": "Stocktwits",
@@ -195,16 +262,6 @@
    "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
    "outlet": "Reuters",
-   "lang": "en",
-   "date": "2026-12-15",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "'Have They Risen Too Much?' NAND Falls 56%, DRAM 12% as Memory Spot Prices 'Take a Breather'",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nWGlSbE1Hc1JQTEpTVHNkSm1SZjNCSnBPRlk3Q0JvaGIwMmNRei1SM0dFSzRZSmF2VkVreDNtdUhDXzlvWFF2ZjRpb3dQVHhNdGxmX3Rn?oc=5",
-   "outlet": "뉴스1",
    "lang": "en",
    "date": "2026-12-15",
    "tag": "",
@@ -309,16 +366,6 @@
    "score": 6
   },
   {
-   "title": "JPMorgan: DRAM Prices to Rise 38% by 2027; HBM Shortage to Persist Until 2028",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1FZOVRlQVpFU3pBbllheW1YbFp3SEtESnZCbXZWbjFuTTluUjVySE8yNk81Vjd5Vi1tYy1tNmRhcktsUVZHSmQ0R1ZfcHJaektUeHRMUzFYUmxnM3l5SzA4SC1vR3pzX0VwMi1vTmZFX0wwNVRibkNzdTgwREpoUVNLcWRnZzJHM3NjMTlMUTN1Qjg0U3ZwY2ZrZmF1YTM3SmpWZDhnVUo?oc=5",
-   "outlet": "KuCoin",
-   "lang": "en",
-   "date": "2026-12-14",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
    "title": "存储器价格飙涨 三星手机入门款调降存储量",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qX0IwQVU5UmtaMHM1XzFmQUgwNzJscXdwMy1VLWs0V2p3cFVXVXZxckhhODNXOFRoYmZBQ2NhYUR4cE0?oc=5",
    "outlet": "集微网",
@@ -345,16 +392,6 @@
    "lang": "zh",
    "date": "2026-12-14",
    "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "小摩维持看多SK海力士(SKHY.US)：盈利预期虽降，存储价格与股东回报撑底_全球市场_财经",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zRWd2SHBXbzdJMm05XzFPXy1xSzY3TlpFUWx5M29PZEpOQzcwZTdLeGF1dDlTcExDQWFmaG5mOXI4YmFGQUxTeFY0VXNDQUZxaEx6U0hWRkMya3ROZjRMZw?oc=5",
-   "outlet": "证券之星",
-   "lang": "zh",
-   "date": "2026-12-14",
-   "tag": "전망",
    "ko": null,
    "score": 6
   },
@@ -397,43 +434,6 @@
    "tag": "",
    "ko": null,
    "score": 7
-  },
-  {
-   "title": "내년 HBM4 가격 두 배 전망⋯범용 D램·낸드는 고점",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoN3B5RUxvbWtzdk01TXFiT2FlWHRYNkw5a0szY2NSbXI2b2p5dTROQnpjLUVOWXlpTmRNOWVBQXlQX2FCVmpmaG9sZw?oc=5",
-   "outlet": "아이뉴스24",
-   "lang": "ko",
-   "date": "2026-12-09",
-   "tag": "전망",
-   "score": 8
-  },
-  {
-   "title": "存储热潮持续！三星DRAM四季度再涨价20% 较一年前贵近3倍",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hUEJSR3NYT0V0RENlaFdZUHI1amtpbXlLcnlGV0hScEE0MXV0YTl4T3hiT3lRRHprX3BobWNWeXZOTlUwTHBXNA?oc=5",
-   "outlet": "财联社",
-   "lang": "zh",
-   "date": "2026-12-09",
-   "tag": "",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "마이크론, 프리마켓 2%대 급락…D램·낸드 가격 고점 우려 확산",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTmZyTHdaNkFBaFg2MVdPbUU0dHVqX2tPSWViX3BjTFh0V29vcTdLLUFMWUtpb0hrOF9JSUk5bFA0VWJTQ21SdGtWbjZCbmhTYm9rQ25wUlk1UGRHaEo4bmZNQnpBQQ?oc=5",
-   "outlet": "제민일보",
-   "lang": "ko",
-   "date": "2026-12-09",
-   "tag": "",
-   "score": 6
-  },
-  {
-   "title": "낸드 고정거래가 23개월 만에 하락…HBM 수요는 견조",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLMDBoSF9CajVITjdWMk5sRFNGMWRVS3g4ajBlS2xwTk5OZGl2ZFhHbjByOUt4dlFEaW4tUzZidDNCTktYNERxRjRIVE1CdjRWZkFYdE5FWkNyTGx5N2x2di03MlVxWGRvZkkwWTN3T3JwUQ?oc=5",
-   "outlet": "스페셜타임스",
-   "lang": "ko",
-   "date": "2026-12-09",
-   "tag": "",
-   "score": 6
   }
  ]
 }

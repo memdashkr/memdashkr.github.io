@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 18:58 KST",
+ "updated_at": "2026-12-17 05:23 KST",
  "sources": {
   "DRAMeXchange": {
    "ok": true,
@@ -10,8 +10,8 @@
    "msg": "7개 품목"
   },
   "대만 월매출": {
-   "ok": false,
-   "msg": "Response ended prematurely"
+   "ok": true,
+   "msg": "4개사"
   },
   "주가": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "뉴스": {
    "ok": true,
-   "msg": "신규 110건"
+   "msg": "신규 112건"
   },
   "기관 전망": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "신호등": {
    "ok": true,
-   "msg": "하락 (-2, 지표 6개)"
+   "msg": "보합 (-1, 지표 6개)"
   }
  }
 }
