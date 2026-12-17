@@ -1,12 +1,51 @@
 {
  "items": [
   {
+   "title": "[단독] 곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yM0dULXlQVmRRZHRoaEpGdk9NNVJ1R1QwSEVqZ0FIdkNIMDZOUzlZeEhTNmRMeENnXzhGQU9lN0NWam1LazdVSjB2N3kzWkhiclBzR3R5OXZ1dw?oc=5",
+   "outlet": "한국경제",
+   "lang": "ko",
+   "date": "2026-12-17",
+   "tag": "",
+   "score": 8
+  },
+  {
+   "title": "SK Hynix boosts HBM output despite DRAM price surge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5",
+   "outlet": "digitimes",
+   "lang": "en",
+   "date": "2026-12-17",
+   "tag": "",
+   "ko": null,
+   "score": 8
+  },
+  {
    "title": "마이크론, 내년 HBM 가격 2배 인상 전망…AI 메모리 시장 판도 주목",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtUlItdjlsZmJObldCQWN3b2JFN3ZKcXVVUXFhRFNfRF9TcGpicHVESE9Nd1pMTGdIbWlQb3Bka1h0bmpLOGJ1ZzM5UURfTHdGT3VoSDg0bGZ1aklDb3c4UW93T0c4QTQ?oc=5",
    "outlet": "제민일보",
    "lang": "ko",
    "date": "2026-12-17",
    "tag": "전망",
+   "score": 7
+  },
+  {
+   "title": "Citi cuts 2027 DRAM price forecasts, sees server memory falling to $1,700",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ybDhhU3VPekNxcDc4M1dmLTZrcGdNQzNRb3JoOVgxeWYwdHdGMHZUN3BxRVgySEFxbEY1cXByZEw5bGNmNVFSNVRZWkxDRENldWRZU1czM05FTGF0dFBJLWpjWkRqcTJiZU1ZamtVZlA?oc=5",
+   "outlet": "Crypto Briefing",
+   "lang": "en",
+   "date": "2026-12-17",
+   "tag": "전망",
+   "ko": null,
+   "score": 7
+  },
+  {
+   "title": "机构预测明年存储芯片价格还要涨 DRAM价格预计涨超300%",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMkQ0YTBrZXdlZHJCZVZuUzdRekZaN0c1WDBFXzNvcERJUXJHb1hiZENFTzZTYW1fdnFadTRhX09YcHg1c09lLW45X1JmcTdDWHY3VWdQSlhEdlM3MTNKUzJYUW5qS3BldnhRYnNUVDEzR1NUTEoyY2xETWVWVmNZQmcwc3g?oc=5",
+   "outlet": "新浪财经",
+   "lang": "zh",
+   "date": "2026-12-17",
+   "tag": "전망",
+   "ko": null,
    "score": 7
   },
   {
@@ -19,13 +58,54 @@
    "score": 6
   },
   {
-   "title": "D램 현물 가격 하락… 메모리 초호황기 정점 오나",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0QzalRDUGlyQk5NYUc3OTF0LXVtSFhEXzhVNXlCZ0FObkRJM1djUF82VHpVVkdxTlhWTjFheXBHS1ExN3UyRkJTbHJiT0dqbU96Zkh5MEZjMEI4WXFHQVlLR3REY1RRZVNRWkNSQUNNSi1UMXBoVGJjV1R0UXNvLXJobw?oc=5",
-   "outlet": "조선일보",
-   "lang": "ko",
+   "title": "[Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5",
+   "outlet": "bloomingbit",
+   "lang": "en",
    "date": "2026-12-17",
    "tag": "",
-   "score": 5
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOcG5yWmhGYW5tNTRVQ050MHR3UDRMZmlNTXpKaXE4N0tkc1J2N0xxa01sclBBMHNkRDdn?oc=5",
+   "outlet": "Howl.Link",
+   "lang": "en",
+   "date": "2026-12-17",
+   "tag": "전망",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "[正点财经]市场调研机构：预计2028年存储芯片价格将转跌",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vN2M2aWlMU3N6SmVkMnhuTjJZV1hCSWpBRlpFa0xtdlQyR1NUYnJ3RElHUzRud0VuOEF5QXFycWYtc0Eya2U3Z3ctWE5mbVpMcDNyb1p1SzRmUHlzLXcteUJCcnFDSzl5UEdSemFnTW0ycFFxM2c?oc=5",
+   "outlet": "CCTV节目官网",
+   "lang": "zh",
+   "date": "2026-12-17",
+   "tag": "전망",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "存储芯片价格跌回一年前，为何还没到降价周期？|证券时报|财联社|存储芯片|DRAM|闪存_新浪新闻",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ST2hlaTFlcERLazJnM0dnM055eHkwZXMwclR0VlBFTzVrTXduTzluTkNKbEQzOHlBQU81R0Fma01mRU4yS0Z2cmh1d0M5MmpISUZuN3J6RC01MXF3dkt4c245cw?oc=5",
+   "outlet": "手机新浪网",
+   "lang": "zh",
+   "date": "2026-12-17",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "存储芯片跌回一年前，手机电脑价格真能跟着降吗|集邦咨询|存储芯片|闪存|DRAM_新浪新闻",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RVzNoUWdNMGh2TUNiOFI5a0hnQ0w2NlQ2SVV3bWJYUjJ5UGx2dTdTdElnTFE3QnlvTFZZOUJXLWtFNXlqRVB1UFNFVlZEUm10X1Q1bkNvLWk0SWlSbjhOODdBMA?oc=5",
+   "outlet": "手机新浪网",
+   "lang": "zh",
+   "date": "2026-12-17",
+   "tag": "",
+   "ko": null,
+   "score": 6
   },
   {
    "title": "[Insights] Memory Spot Price Update: DDR5 Prices Fall 5.28%; NAND Price Declines Expected to Moderate",
@@ -181,36 +261,6 @@
    "score": 6
   },
   {
-   "title": "Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5",
-   "outlet": "머니투데이",
-   "lang": "en",
-   "date": "2026-12-16",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "Analysts see memory chip prices falling from 2028, contradicting chipmakers’ 2030 outlook",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUWpaVXpFclhtZXJEVmVsU3VpcDFsRDl2WWV3czNDVWVHNk1neXozNXg2ZHQ3anhzMVMzNm10SmFUTVh6b05wYmJiek55b1JmLXZVejd0dnBiWEd2bVJrb2xhRnJGc2Q3cDhOWE9ZWEN0aU9jaDVhYUtGQ0oyaXNLVA?oc=5",
-   "outlet": "Cryptopolitan",
-   "lang": "en",
-   "date": "2026-12-16",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "今年涨322%、明年还要涨30%！机构预计存储芯片价格2028年开始回落",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wR1BPZGhhYUh1UGxMUjZJeE0zTVhtMGVaMi15bWJzd3o2Zk1feUFkSlJUdHo2Rl93ek15UWpPbW9RVUNiT2E2YWZuMTN5eFlreE5DXzg0LUI?oc=5",
-   "outlet": "驱动之家",
-   "lang": "zh",
-   "date": "2026-12-16",
-   "tag": "전망",
-   "ko": null,
-   "score": 6
-  },
-  {
    "title": "分析师预计存储芯片价格将于2028年下跌，与芯片制造商的2030年展望相左",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2t5YmhvQURfSTV3RDZEOWVQZklGSm9RS0IzVXdmYllHVFpFWkVILXBYQ0VrVTJTa2J4ZGwteUljemFqbUx6TjdtRlJqSW9DZC1qZHlVb2FqZzNFYTlVVGNMTmJIcWUzOWFPN0U1ak9TNWtFcVc1OWx3MUZxWjdwbVZxTXNya09v?oc=5",
    "outlet": "Cryptopolitan",
@@ -256,16 +306,6 @@
    "lang": "ko",
    "date": "2026-12-15",
    "tag": "",
-   "score": 6
-  },
-  {
-   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
-   "outlet": "Reuters",
-   "lang": "en",
-   "date": "2026-12-15",
-   "tag": "",
-   "ko": null,
    "score": 6
   },
   {
@@ -366,36 +406,6 @@
    "score": 6
   },
   {
-   "title": "存储器价格飙涨 三星手机入门款调降存储量",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qX0IwQVU5UmtaMHM1XzFmQUgwNzJscXdwMy1VLWs0V2p3cFVXVXZxckhhODNXOFRoYmZBQ2NhYUR4cE0?oc=5",
-   "outlet": "集微网",
-   "lang": "zh",
-   "date": "2026-12-14",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "存储价格明年上半年见顶 NAND先DRAM走弱？摩根大通：存储利润率有望穿越周期",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oWW9USnVMLVc3by1nZzZSaWstMkVrZkQ4TlVTRDJWd19zOXRLSEl5dGlDdVExWE0tOHlqNnV3X3NINEdwVFlWUEtIaDVHX3lJZ2NzTzAzaXZRLWNPVE1nb09nRmpKaFlOdHNicWhsUTlTQQ?oc=5",
-   "outlet": "上海有色金属网",
-   "lang": "zh",
-   "date": "2026-12-14",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
-   "title": "存储芯片涨价潮出现分化！NAND现货跌幅扩大 DRAM还能涨多久",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tS1RSdWQ1bWZxb1hEVFNuc1pwcnplMm1BSVFHN19oNVN6MFdxcEY3X1JJUktJeEMyVW5RMmx4UjZ4X21Md3JaRG9ndjdERnJmdENOMmhoWGs?oc=5",
-   "outlet": "驱动之家",
-   "lang": "zh",
-   "date": "2026-12-14",
-   "tag": "",
-   "ko": null,
-   "score": 6
-  },
-  {
    "title": "存储价格风向变了？闪迪下调2027年NAND需求预期，现在是囤货还是再等等- 行业热点",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TUHdyMkNzbm9xVk83SUpDV3M2d01CSXRfLVBINV9CTS1WelJGTjMtTlRIWUZNbXpoZV9FajRoZmhDdFFHQnJiLTh3cGVqWGJpclExVVZkOGc?oc=5",
    "outlet": "智电网",
@@ -424,16 +434,6 @@
    "tag": "전망",
    "ko": null,
    "score": 8
-  },
-  {
-   "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObzNia3VRUjlFdDhMQjBqcTVjb283NkxaejY1aHY1aGtoaER3Tm5aS085dy01Y3AyLU12VjNtYUtCZHhRZ0tFald1US1hNjlYQ3ZWMDNucTBoX0xlR0xsTTFYTk5QVFdWYW1CdEIyYTQzRlVFbi1YVGJMYW9TdDd3Uy0tVG5OVXVOSWE3UDVmT1AwLVgtNlA0WlFTUnRrams4OTNRb0V5MVZvZC1lZVFsTjRHTEV0elBZNUJMZWVYSjlHUExXSENsTVJwaFp4RVUyWkh6RVpyNDM2RDNhV2g2Ym16V0pSaE84OGs5Mk5CVUQ1MXQ0dFlzeENMRi1IeWdLeDBSVWNueWFHaFBLdUVlOWZPWlNuV3BLTHc0clk5M1V5OHprVTFz?oc=5",
-   "outlet": "Tom's Hardware",
-   "lang": "en",
-   "date": "2026-12-10",
-   "tag": "",
-   "ko": null,
-   "score": 7
   }
  ]
 }

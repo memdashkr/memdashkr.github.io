@@ -2,6 +2,26 @@
  "items": [
   {
    "product": "HBM",
+   "low": -19.9,
+   "high": -19.9,
+   "basis": "YoY",
+   "period": "2026년",
+   "date": "2026-12-17",
+   "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261217-13359.html"
+  },
+  {
+   "product": "범용 DRAM",
+   "low": -19.9,
+   "high": -19.9,
+   "basis": "YoY",
+   "period": "2031년",
+   "date": "2026-12-17",
+   "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261217-13359.html"
+  },
+  {
+   "product": "HBM",
    "low": -19.0,
    "high": -19.0,
    "basis": "YoY",
