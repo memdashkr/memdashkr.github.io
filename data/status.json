@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-22 05:22 KST",
+ "updated_at": "2026-12-22 12:32 KST",
  "sources": {
   "DRAMeXchange": {
    "ok": true,
-   "msg": "12개 품목 (기준일 2026-12-21)"
+   "msg": "12개 품목 (기준일 2026-12-22)"
   },
   "CFM": {
    "ok": true,
    "msg": "7개 품목"
   },
   "대만 월매출": {
-   "ok": true,
-   "msg": "4개사"
+   "ok": false,
+   "msg": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "주가": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "뉴스": {
    "ok": true,
-   "msg": "신규 114건"
+   "msg": "신규 111건"
   },
   "기관 전망": {
    "ok": true,
