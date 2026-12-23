@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 03:07 KST",
+ "updated_at": "2026-12-23 11:57 KST",
  "sources": {
   "DRAMeXchange": {
    "ok": true,
@@ -10,8 +10,8 @@
    "msg": "7개 품목"
   },
   "대만 월매출": {
-   "ok": true,
-   "msg": "4개사"
+   "ok": false,
+   "msg": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
   },
   "주가": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "뉴스": {
    "ok": true,
-   "msg": "신규 111건"
+   "msg": "신규 112건"
   },
   "기관 전망": {
    "ok": true,
