@@ -2,6 +2,16 @@
  "items": [
   {
    "product": "HBM",
+   "low": 28.0,
+   "high": 29.0,
+   "basis": "QoQ",
+   "period": "",
+   "date": "2026-12-24",
+   "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+  },
+  {
+   "product": "HBM",
    "low": -19.9,
    "high": -19.9,
    "basis": "YoY",
