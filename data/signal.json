@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "verdict": "하락",
  "score": -2,
  "counted": 6,
@@ -13,7 +13,7 @@
   },
   {
    "name": "NAND 웨이퍼 최근 변화",
-   "value": -6.89,
+   "value": -1.48,
    "unit": "%",
    "dir": -1,
    "note": "512Gb TLC 주간 변동"

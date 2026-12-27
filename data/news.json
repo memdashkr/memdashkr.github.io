@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "[경제 헤드라인] 삼성전자 내년 HBM 1위 탈환 전망 나왔는데…SK하이닉스가 꺼낸 반격 카드",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzQ0NUcU85bWVsSG93dE4xalpNVnlTbll2TWxvRUpUWUtMM1QyckR1Z19BZnNYMWVwcTRGQm1KUzFWWW53bEVXalp3X3BZdTNILUI4ZHBxMUVKR1RPRk5ZWVdjUDhlWkV1ZGNSc0ln?oc=5",
+   "outlet": "데일리25",
+   "lang": "ko",
+   "date": "2026-12-28",
+   "tag": "",
+   "score": 3
+  },
+  {
    "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vMUZqb1lBbnI1dDBFa090N0V6dWp0OEJSRUFQNjBvcmVOc3ExdHpxQWw5SVRTYkF2OW1xXzl6WWdRR2d4VWNQM2t3dVdMQQ?oc=5",
    "outlet": "전자신문",
@@ -13,6 +22,26 @@
    "title": "存储芯片，价格暴涨300%！最新预测→",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbmVXYkRoQS13VFdRdEdfd0I3Wmo4VGNwb2hicm5GUG1taXRyLXFmeGIwMTZnd3BrQ3VmYjY5YVBiUlE5aUlpZkRpUlRIZGd6SHRMWm5LQ2Y5eUdDT3JCVHc5RE1vUQ?oc=5",
    "outlet": "东方财富",
+   "lang": "zh",
+   "date": "2026-12-27",
+   "tag": "전망",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "高盛：今年存储芯片价格涨约300%，预计2027年底电脑和手机价格仍将分别上涨10%和5%",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sSEdaZGRYNzZNRXRwdk5EVU1VcTNMWkRKbVByem5vaGtpQnpHRXozR2h4cWlnSGpqZW5VNGVZdXl5em9DanF5clkzeE1tQQ?oc=5",
+   "outlet": "金股讯",
+   "lang": "zh",
+   "date": "2026-12-27",
+   "tag": "전망",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "高盛报告：今年全球存储芯片价格已暴涨300% 预计2028年转跌",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1lkM2UtQzdRcW1DTndRWVlMVW1kaXMtU0lvVHg5V3FuT2VhN0gtWEtHWjQtZVByR3Q4aHJNR21mTGJ5RHIxYVVpcGdqWXBUQVQ5eHdWWi0xbDNaUkV3dWZhNEw0T3o4RFNUdE5LSXFoanpQNXZzSVh6ZGlZMGZkaEZJOA?oc=5",
+   "outlet": "新浪网",
    "lang": "zh",
    "date": "2026-12-27",
    "tag": "전망",
@@ -36,6 +65,70 @@
    "date": "2026-12-27",
    "tag": "",
    "score": 3
+  },
+  {
+   "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+   "outlet": "디일렉",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
+   "outlet": "한국경제",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "빅테크 공급 확대 요청에 … 적층단수 낮춰 HBM 생산 50% 늘려",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxQ3RGQ3doTW96dUJEUlhEeFJrbk9nTUVrYnpjX3ljbldzT3JNNno4ZjY5cXhTU19CTWthaVJ2NDBkZGxJdVdBNTJvekExM0NwZWhjZjB3?oc=5",
+   "outlet": "매일경제",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WjdCNnhiZmZLRTMtSkVvX1UzbHpTWG4temtZZHdYZGtEMjJRSXJIVlJ5NjMyaElnM0JCN0Z2Y1JUZy1mdHd1TmFsaFpBaUFpVmxGOTRSeEpUQQ?oc=5",
+   "outlet": "한국경제",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FRHJOckR4Ty14bTRXb29BcHVNNkR4cUlPQ0ZieGF5TmFSbzhzbWRqb3F2dGlsS1lJVDBURlR3b0JEb2J6cHlXYnFyOEpGZEw1ME1IYUhWMTJ6V2_SAWBBVV95cUxPY3RUbzdxQnlJWU42VG1FVEpSTUJwMmhpa0JJbFZuTkJZbjVGTzlTWlNqQ1V2YkluWUtJanpESTdjWjZEaUFkQXg2cmF1OGVyRTFibjdYZmVnSDVJanRGaHM?oc=5",
+   "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "엔비디아, HBM 수요 ‘과반’ 깨지나… 내년 비중 43% 전망",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNzBHRzdYeE1zRndqYjRWWkh3NU5iRjVOa2U2eHpsMVJ4UWJYMFZOYldiWmJINExsbkFzZ1hNWXJqVkJsZ0NfdURGbWQzelZ4Z3F6OWlsRWk3WjFmRXF3YnF0QjFiOTN1ZWFWYXRwZ1XSAXRBVV95cUxQTEZ0b1NDY0YtM1JKZkZIek1QOEQ4V19FUjZ6a21YakxlV0doWFJNZ2M2bmdvZkxaUU5tM0ExWjhlSkFGdDRmYzBjX0lTYTdDenhZLXpXS0tUU09BcDY0LUFUN2dHVmZwMlVXbzM2NnR6c1l6Mw?oc=5",
+   "outlet": "IT조선",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
+   "title": "Samsung, SK hynix, and Micron Sued Over DRAM Price Fixing Amid Samsung's Expected 20% Price Hike",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNek96Q3hJZDJ1YkZSX25fUnNla0x2TDFxT2V5VGdMMHl2RklHcjB6aHIzY29KWnZNR19remJBMWpYSGZheUFXYlNacVJqSHNwVE9EMEpHYVV3MUNLejBYNUFMR25DYUpfNkRVdlhub2hpbmJJSVdBYWNVd3Q2NFV2WEZHcVM0VFhYMDBjRDA2cURIZDIwa05pSFd6bGQ3VUsxaWhDRG4xZy12OFNkcVFqNThhdTFTSUpXb1ZZdw?oc=5",
+   "outlet": "scanx.trade",
+   "lang": "en",
+   "date": "2026-12-26",
+   "tag": "전망",
+   "ko": null,
+   "score": 7
   },
   {
    "title": "2028년까지 공급부족 전망…현물가 하락 딛고 삼성전자·SK하이닉스 바닥론",
@@ -125,6 +218,36 @@
    "tag": "",
    "ko": null,
    "score": 5
+  },
+  {
+   "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWF9lZUhsZkpQMHc1T3dnMzBqY2prenpuMFhzd3Axbzg0b0cwaXEyNF9VaFFpbC1Tc1N3SGg0MlV3dDdDS0FGVTVyOTFpUmlYVldKSGlWZ3A2a0ZpSUFtNXZiTm9kNXNVaF9NM0lZYXc1WXpYS1NuQndTS1dJX2Y0QlJ1SnMwYlBsZlcyR2J3NzRaSk5aS3RXQ0xGT0VmNE1GOExKNU44Tm5FWV9UTGtmYlRrdTdlMXh0aUxVckcyRnRzWVBydFM2SW9zUVRhLXUwbkkxeHdyZWJ0WHprQzhCNWpBeHA?oc=5",
+   "outlet": "TIKR.com",
+   "lang": "en",
+   "date": "2026-12-26",
+   "tag": "",
+   "ko": null,
+   "score": 4
+  },
+  {
+   "title": "Memory prices, global tightening and AI backlash pose risks to Korea",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mRTJ2dnExOHhtMjVnQUk4UThiUTFERXBvUmZaWFVvV3lWM0dVYlRKY0tUeldmQXRYeGFkTTQzYWMweTBWMElRU2JnWGpvZUlOeUp1Z25mRnRVNkpnX0lqTHR3cjVtNndJdGdjX0t3NWFXRFVlVnRfRUZnZ3ktRXfSAZMBQVVfeXFMT1I3X1ExSWp2ZG1Oc0E1MUpmMTZJX290eGJuYS1WQWpEeWpmeDZPSTdoOS12SkNocUFZOFNIOTE3c2Z2a2VCanM4SVZtMTBNX2h4YTFoZTN3eHFISzFNTHBQQlM5Z3JZd1lOM3VtV0FzQzVNc1hQLUNxTk1tM1NWaEhVZzNDSVdkaXlqODQ2cmdfLXk0?oc=5",
+   "outlet": "Chosunbiz",
+   "lang": "en",
+   "date": "2026-12-26",
+   "tag": "",
+   "ko": null,
+   "score": 4
+  },
+  {
+   "title": "Goldman Sachs Forecast: Memory Chip Prices Won't Fall Until 2028, but Phones and PCs Will Still Be Pricier Than Today",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04cHpJWmFHYlpxTzF1a285MGtsZzN2aWpuc2ZSSWVHcjgzbnptSFpGclhudnBBcDNvQjMzVE1oa3l6bEY3TGNvdjZzZFZlcEpPSmdsZTlGeVh5ZXhJdEd1Z2FpTlk5ZXV2MUtiNjVhZWc0Wm84LVE?oc=5",
+   "outlet": "BigGo Finance",
+   "lang": "en",
+   "date": "2026-12-26",
+   "tag": "전망",
+   "ko": null,
+   "score": 2
   },
   {
    "title": "高盛预计存储价格2028年明显回落 芯片供需调整带动降价",
@@ -235,16 +358,6 @@
    "score": 5
   },
   {
-   "title": "高盛重磅预警！2027年电脑、手机价格或再涨！海外存储双雄内存长单延至7年！蓝思科技涨近12%，消费电子ETF汇添富(159178)指数大涨近3%！",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSnVtbmNEalJ2dXR3S0ktb1JxTFQtaG54ZXZ5UXpjZ3BJYnY5ZDNnZnk3UUpHM3V1NzI0UWZvWER4b0c0WDBacXE1RnJxd2RKLTlSMEEwdTE?oc=5",
-   "outlet": "Jiemian.com",
-   "lang": "zh",
-   "date": "2026-12-24",
-   "tag": "",
-   "ko": null,
-   "score": 5
-  },
-  {
    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNeGdGOFhhZlk0dVFmYS1xcGlrU0prbWg5Nm13b0lpRkdVd2lPenUyaTd0OWVYN2hzMUFZeGZrSklzVmcxWW1HVkVGSWxpaTEwODd5aERYWnZzWllEQ2pPcWpvY256VEp4QkJDZlk0ZjgydDBxMHNNWDNGdkNiYmowajUxQlN5OGc5V2xINVdicGRsdTlrUnROc3hoTkxad09ubXVUOU9kU2xKYjVOWFVZQjhTbWlDLWgta0xYbHFaTXc3d2ZLRVZLUXh3YVBxZUlKdmstQVlkUnI4OTJZWENGQWJQOFdOamV5M3k0Mm9TeDgtc3lfelZrM25SQ2w5ZmJVckFFSFNNSDQ2czZ1dHNZdWR3ekV1d0hvR19KTU9meDNyLXRJendoYnkyOU9FcTV3bHY3YWlOMW1PSnRsaTdJd0ZocW04UmdyUk9WemdaUkc3YUtSU3F3Q1NWSS1QVUhyYXFxQS01NWxZYVppamZTVjZpY0gzSTg5dm1fbg?oc=5",
    "outlet": "Tom's Hardware",
@@ -321,119 +434,6 @@
    "tag": "",
    "ko": null,
    "score": 6
-  },
-  {
-   "title": "내년 D램 가격 상승률 전망 32→41% 상향",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMlV0VVMtQ21GLWdYUE9wMm1zZnZhM1FESjl3RnZiRU4xUTVPU2cyczZKdFVvV0E5Qzg2S2M4aWdqNXRCU1hlVkFxUHgzX3FWVzJuQjhBRzRGV1Mya0pUbEJINE5zcFU?oc=5",
-   "outlet": "연합뉴스TV",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 9
-  },
-  {
-   "title": "AI가 키운 D램 시장…내년 가격 40% 상승에 매출 1조달러 초과 전망",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZM1E0QnNfSU5xVHpwcFB2RkN5eFdDaE5RbE92YXU1YWx6NmJaZ0drQUtjMml6THpoMDdQN1BhZjcwRUs4TTAtS2VVdFI1X0Z4QWtxMnNnYTRUa3FDc0lGNVZGLWc0VG5yQmc1QzVPc0FXOGvSAXdBVV95cUxPQk1jbWplbVBoYl9ScjNoUnVQUjdEN3BjaTRlNXl6UmZBVllTclozQU90NDFOb2RkQTFfRlVEZ0t2RmJnOEZjQXNCdWdQOHJBb2xLTXNhLWlYYldEcGNleDJuQllFc09OckJ6Zmh2eGpfZjlGWnVKZw?oc=5",
-   "outlet": "스트레이트뉴스",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "내년엔 더 비싸진다?…내년 D램 가격 상승률 40.9% 전망",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSk1yT255NWxwSzAwYS14a3d5OTJySDJKbjlBNXlJZi1OdFBHSUg4NEphbWRYMHZYSEVPR29qYnN0SXRiUHQ3cFpwQTJ4bUx6OFdIVXBB?oc=5",
-   "outlet": "위키트리",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "내년 D램 가격 40% 이상 오른다…매출 첫 1조달러 돌파 예상",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJOGhCbVlMb2RoeXZaMVhqSkxYVDlxYmlMWFBDNFJHbjROeXVuMGFTa2d0NzZScFRaaVFCZGdmcUl4cklWdGYwWEpvcjRLSUllTHR5TmtUWTZqb1ZxdkxicnY3eF9WY3d5bnZTaEtXemzSAXRBVV95cUxPenZ2Wnd5YmN1NHdTc3VmTklBT1FtdlRWbFhnLUtid1hoSEkwazkyMmQwQWY1cDI2eHdVWUVwTHF1SzRoOXpEdElHdDUwM2dJbVNWVWFOX1pDcXJtbWhQdHZTMlFISnNkdi1SSkdmNFBSRXhDQg?oc=5",
-   "outlet": "IT조선",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "내년 D램 가격 41% 상승 전망…사상 첫 1조 달러 시장 눈앞",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelZsTVBza3lWYXlaUG5LNGNDMUdNWlV1cF9LNkozZFltekcydFZXOVB3Wmp2Z3M2SGVjYTAzckl1VzhYYVNxc3dtc3hTZHFSNVA5R3RBbjlMN2p6X2ZSOVBRZzR5cEhsdHFWaG1wOEk2SUxNWEVXZjZuX0dpYkZtYnpzYlQ?oc=5",
-   "outlet": "글로벌이코노믹",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "D램 가격 전망 다시 높였다…다음해 평균판매가 41% 상승 전망",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzVUFQWkEzUkFia2xJYTNPUFJ2UHZNb25wSU9NOHgzdGlKaGt4SnRhSDVCMl9CbkZha1lGWm82WjF2cC1zN0c5UW9sTDFnYmxNUG9yenhkNXBTQ1VNVzdTUktRcG9Qa0dkU1HSAW5BVV95cUxNUDVMZG1od01iWFQ1ekhGMkh2T1lpb2M1S3VZdVQxZXg3NUNWZ2tWNDBQYndCc3JENmdmNU04UG9sanFNZVZGQm9jYWFTLVRsc1ZaaEhtVHRqOTJCT0wwRGxTdDlxMVViX0ZJZmJjQQ?oc=5",
-   "outlet": "파이낸셜투데이",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "옴디아, 내년 D램 가격 40.9% 상승 전망…매출 첫 1조 달러 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16UVVWT0VGVnZaR1FvVTN1ampweF96aUxKV20tVWw1Tmt5VU05UFJiRURQOFo0Skd6M1pxUS1xNV9nRTdqXzZvQmpKdFh6ME1nakRVLVV2blVWbElFOU1VQVRVYlZqT28?oc=5",
-   "outlet": "제민일보",
-   "lang": "ko",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "score": 7
-  },
-  {
-   "title": "Omdia raises DRAM price forecast, sees market topping $1 trillion next year",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNTjdXdW5CQjg0Z0lvV3lYUUNjQlpiNU5zVWViSGxZb0x2c2QyUnc3YUlTd3AtT1BqdEZnbEljbVBwVkFaT05mZy1kWFRzQlpPVlN3NjMwU2twbXJadFgtSFk0STVIUW1nT3ZUenRyUFFqMHhSRHhsNjh30gGOAUFVX3lxTE1GRk1IQjZfekVyZVpmSlJXOEVuTk1vZkpOUkxJWENGeXRyWDlPZnlueXh4Y055UDlmWFZKM3ZJaXlWUW1TdVYyT2xNS05DV0hFUmFSNDd2dktvTlpzXzdnMFZsRjhmcW8wYmlHN0lLTVRoOF9Qd2RERkdURWdnTjZpZks1d3I0VlBDWmtxV1E?oc=5",
-   "outlet": "Chosunbiz",
-   "lang": "en",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "Omdia raises 2027 DRAM price growth forecast to 40.9%",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWWJXcGJVVlhvWHNWUzdjMzRMNUV0VjNHT1M3M2N5NkVzS3VkNTJBc1k2QkZrenEtc0pzSjU2cThOWEl0aDlVUll1RjNkRWx1czU2bm83NGw3TXNuZFZValRtOUNKd3JKYUVUMlhlQ0txT1U?oc=5",
-   "outlet": "Crypto Briefing",
-   "lang": "en",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "Bernstein: South Korea's HBM exports remained robust in November; memory prices are projected to peak in 2027, prompting a more cautious stance on the sector.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2dYTnlNVEZGYXlua1VvV1JQZ2VrTXNlWm1ZcXdfLXJhb2p6S1FDa0dRZ09TRE5BQXN5S0FJQUVrVERGWlFNNHNGN0FrV29GNm8zdHFaRzVBQXYwNmZ5eGNnY2JGZjhHVmI5LXZ5OGFqYzIxc2V5R0VvV3FrLUVQQzlMV2ZrQnJaWGNHUFFnY3pqQ3RaM09YN3RQXzRtUDdNYnc4VzJmV3hmZw?oc=5",
-   "outlet": "富途牛牛",
-   "lang": "en",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "DRAM prices to rise another 41% next year…Omdia raises its forecast in three months",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56VmRCR0psZmYxQ05lQ0tSWmNwYzlYQjZNMHRQUjVpZzVjdC1SbVRmekVGa1RsdzUwUVRNanlrR1R5c1ltNjdiZmdtSXY3S1A1WGJzVk56VmFiZ2JjZWljaDJHZWxYRHJHQ3lnSA?oc=5",
-   "outlet": "뉴스웍스",
-   "lang": "en",
-   "date": "2026-12-20",
-   "tag": "전망",
-   "ko": null,
-   "score": 7
-  },
-  {
-   "title": "三星电子Q3存储器价格较去年上涨270% 产能满载、DRAM份额升至38.3%",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aWkRPdkwxNDBoV18zLUNRTlZHTl9DRVJzVHg5SEVUQk5XSWd1WUZVbENoRDZOZ3B2YTVlcjJ4VjAzZnVCamZzZ0NR?oc=5",
-   "outlet": "集微网",
-   "lang": "zh",
-   "date": "2026-12-20",
-   "tag": "",
-   "ko": null,
-   "score": 7
   }
  ]
 }
