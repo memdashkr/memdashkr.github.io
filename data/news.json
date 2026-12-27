@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vMUZqb1lBbnI1dDBFa090N0V6dWp0OEJSRUFQNjBvcmVOc3ExdHpxQWw5SVRTYkF2OW1xXzl6WWdRR2d4VWNQM2t3dVdMQQ?oc=5",
+   "outlet": "전자신문",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 6
+  },
+  {
+   "title": "存储芯片，价格暴涨300%！最新预测→",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbmVXYkRoQS13VFdRdEdfd0I3Wmo4VGNwb2hicm5GUG1taXRyLXFmeGIwMTZnd3BrQ3VmYjY5YVBiUlE5aUlpZkRpUlRIZGd6SHRMWm5LQ2Y5eUdDT3JCVHc5RE1vUQ?oc=5",
+   "outlet": "东方财富",
+   "lang": "zh",
+   "date": "2026-12-27",
+   "tag": "전망",
+   "ko": null,
+   "score": 6
+  },
+  {
+   "title": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체]",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MW1FNDFXaDduekxnTDNmamUzaVVsZ1RLX2tCakw3ZndGY2tWS2dKa1FqdzBGeEdjalJCMk1TckNzanJZZHE4U0RyYUcxTUpDcm50dmp1d3R3ZFQ1SW02TmkxZDQ?oc=5",
+   "outlet": "디지털데일리",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 5
+  },
+  {
+   "title": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pU1NJTEhwUkZMdHA5c0ZqTFJ6bWU4R0hrMXQ0UWFZMy1PUENrUzBGV2pfcTlQeGhETDI4MVg0VmxLQ0VuNml4UHVXVEZ1VHZONzJ6NDhsQjA5OUHSAWBBVV95cUxOcWxGNHd0dWZpVDViSWFpMFJvbThGd1hJbVUtdm9MUy1DblQ2UTlIMzdSYmNjbFZHTDIzYlNmNF83bC1TY2dMeWNJVE1IeGlmU2hRN2pHQkpiY2FpYkdDM2c?oc=5",
+   "outlet": "연합뉴스",
+   "lang": "ko",
+   "date": "2026-12-27",
+   "tag": "",
+   "score": 3
+  },
+  {
    "title": "2028년까지 공급부족 전망…현물가 하락 딛고 삼성전자·SK하이닉스 바닥론",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82TV9fYkNXUC04Rm1PdUxCYVU0cm95dE9YQkdKNVVFLTk1T3lLeTJkcHJ2S29HcnVoemxpWjIyTjNWemRTbUZ2VURqUXpiVE1scEZvNA?oc=5",
    "outlet": "이투데이",
@@ -30,6 +67,16 @@
    "score": 6
   },
   {
+   "title": "等等党要失望了！高盛预计存储芯片2028年降价 手机、电脑却或比现在还贵",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OSlBFS2d0MUFXaHc3VnA2S0ttalBMaVNkTVVoNHpwVm05LW41WTRxYm1Ha0RLZXdrOE1lRFFIcDJBdlRxa0tkS1FBVl9QeVpQa1lLeVZqOUI?oc=5",
+   "outlet": "驱动之家",
+   "lang": "zh",
+   "date": "2026-12-26",
+   "tag": "",
+   "ko": null,
+   "score": 6
+  },
+  {
    "title": "HBM memory price increase 2027",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BY2dycDNRVEJ6azRHNllHZVNzWkEyWnkyRjVYNUFuNHNud0pYNGx2U3Rqbm1uSkJWVDA5XzFDbjh2bHh1MFY1RFBpTGFPNGwtY1VlS2c0LVRoelVycGd1ZlRCbVNFd1UtTVVuaFFLdw?oc=5",
    "outlet": "Startup Fortune",
@@ -43,6 +90,16 @@
    "title": "HBM4 Reshapes the Market... Samsung Electronics Seeks to Reclaim No. 1 Spot Next Year",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KRXBCT1l6a1BIRUdCWG9UVmlIcWpQY1o5dTYzRG5QZ1BfSnF2eWNzZ3FqQnJTNzBwQWtwVDRLaTVQMVA5c2dGSHI5R2w0ZGwtSEFmWDE5V1FLT1BPTDJFNnd6cGc?oc=5",
    "outlet": "아시아경제",
+   "lang": "en",
+   "date": "2026-12-26",
+   "tag": "",
+   "ko": null,
+   "score": 5
+  },
+  {
+   "title": "LPG Prices in Armenia Reach 320 Dram at Some Stations",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNXBQczUwUi1GYTFPeWM2VzlxYTlmUkRPd0NlWUUzQXJSc1FMeXhqX29LSnlSSzRwMjhZdU05ZkJoWXJER0JYUjFvZFhxcHdmT1d0emlEalBEbENLMWZXX1FGbXZmOEtEQXd0S2VmYw?oc=5",
+   "outlet": "Azat TV",
    "lang": "en",
    "date": "2026-12-26",
    "tag": "",
@@ -68,34 +125,6 @@
    "tag": "",
    "ko": null,
    "score": 5
-  },
-  {
-   "title": "存储芯片暴涨300%，AI需求把价格拉疯了！",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTBxRG0zMUxGWG9ZLWlmUEVQV1RtU2lNYVJpRHR0dUxXblhZaGZuSnhSNG1TQWx4aGdtNXpMNWlxYmdRYmlIN0MwQ2xPdkxURU93eXhQWWduQWZMcml2Vm9heHUxWGZHaWdHQVo4SVdtdGhiSUJUc2lkVl9DV212Sg?oc=5",
-   "outlet": "北京日报",
-   "lang": "zh",
-   "date": "2026-12-26",
-   "tag": "",
-   "ko": null,
-   "score": 4
-  },
-  {
-   "title": "삼성전자, HBM 반격 본격화…내년 매출 1위 전망",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WR0JnZ3BWdGd3dWpPUDVBY2tVbmVtbFEwOTBGVTZnRmE1QVg0TWlYOFZxekV4dFBxXzVQRnNSM3NETjVQc0dJbDRFVzZWd1JIX1pqOFA3MG45MXMxWEdJTA?oc=5",
-   "outlet": "뉴스토마토",
-   "lang": "ko",
-   "date": "2026-12-26",
-   "tag": "",
-   "score": 3
-  },
-  {
-   "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 추월하나",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04V2kzbW16cmJjcEdVLU9ZSkg2TjlLMWUzcjh0Y2hWbFNISnFJLUJFVEZOd2NGNnB6NTRKZ2J1UkF0WWJwanlWd1ctanpydDdrbHZZeFhuZ3hKQzdBWXdocDd3WWl3SlE?oc=5",
-   "outlet": "제민일보",
-   "lang": "ko",
-   "date": "2026-12-26",
-   "tag": "",
-   "score": 3
   },
   {
    "title": "高盛预计存储价格2028年明显回落 芯片供需调整带动降价",
@@ -136,15 +165,6 @@
    "tag": "",
    "ko": null,
    "score": 5
-  },
-  {
-   "title": "삼성전자, 2027년 HBM 매출 점유율 40% 전망",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OMXF5bVZQSlVLQnhFLUNvTFZhUnlDaFhReE5yQ0l4TThqZnRxNDhQYmxFYi11UFFieVI5TnBoNmNZUkN1ZkxyNGtGU3R3UnREamRR0gFYQVVfeXFMTzFmVGRFWG1CLTMwaU1HMUlhVHlNVVJldzNGcWZ4dUVyQ19rV2kycXRTVmY0Ui1uRTE2ZFQxdmtCTnY5UUJmMzZTVGEycURHMWxDbFVkMlNzMg?oc=5",
-   "outlet": "토큰포스트",
-   "lang": "ko",
-   "date": "2026-12-25",
-   "tag": "",
-   "score": 3
   },
   {
    "title": "TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027",
@@ -208,16 +228,6 @@
    "title": "SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUJpb2ZpX2xHdXF6S2FJUjYtWXp0dlJSTHA5M3JtaTNMOHY0ZDRWdVI2TU95eTF4aHAtRnV2ZGJUNzJxUWRFYWRKVDA4ZEpHMGlVY0tEa25KWVBsUnBrdXExT2FkdHB5d1RaOU5CNkxsaUxaNjE1ZFlpVkJ0eHZsQ2RwYnBFVVhaZW9OVmxKbjI3cWVOcFBQR0cxclV1cVRGTXBOVTgyWGVndnkyT0E?oc=5",
    "outlet": "24/7 Wall St.",
-   "lang": "en",
-   "date": "2026-12-24",
-   "tag": "",
-   "ko": null,
-   "score": 5
-  },
-  {
-   "title": "Jim Cramer: Lower DRAM Prices “Would Really Help” Apple. Micron Owners Are Rooting for the Opposite",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS2dITVc3azdXVTMxbjdmb1ZDOFloSncyeV9pNmJVZThIekg3MUNDT1ZWeThfTUlzQ2ZOM2F6dnFQaHZkMkZ5c1NYV1l5cWhxTDBVMy1GRUY3dE9VemJZazJmb0RQNHNPUEtwSkxNM2NjS1ZOWmN1ZFN1aEpjMFpIV2d5QlBFcGtveGxwMDRlMlN1cTh4cEk5bE85RUo4VzV6bnZMcmNlVEtsNm9PS0RNdGl4ZXVhTTlqb2Z0MlRHTQ?oc=5",
-   "outlet": "TIKR.com",
    "lang": "en",
    "date": "2026-12-24",
    "tag": "",
@@ -311,16 +321,6 @@
    "tag": "",
    "ko": null,
    "score": 6
-  },
-  {
-   "title": "闪存价格回落！华强北部分现货跌回一年多前水平- 数码科技",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWOTBELXY4ZmIzeXVHcDBYN2ItMnRreGltZkRvQ05sOVZBc1NtLXZ3d1RLaEl4V1Voc2x1d2YwZGpyc0RqNXJDUkkza2pITG9oS3RzZ1pLdG4?oc=5",
-   "outlet": "智电网",
-   "lang": "zh",
-   "date": "2026-12-21",
-   "tag": "",
-   "ko": null,
-   "score": 5
   },
   {
    "title": "내년 D램 가격 상승률 전망 32→41% 상향",
